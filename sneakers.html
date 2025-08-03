@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sneakers - KYV Store</title>
+  <style>
+    /* Same styling as smartphone.html for consistency */
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #fff;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    img {
+      width: 100%;
+      max-width: 350px;
+      border-radius: 10px;
+    }
+    .info {
+      flex: 1;
+      min-width: 250px;
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 24px;
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+    }
+    .price {
+      font-size: 20px;
+      font-weight: bold;
+      margin: 15px 0;
+    }
+    button {
+      padding: 12px 20px;
+      background: #000;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      text-decoration: none;
+      color: #333;
+    }
+    footer {
+      text-align: center;
+      font-size: 14px;
+      padding: 20px;
+      background: #fff;
+      margin-top: 40px;
+    }
+    @media (max-width: 600px) {
+      .container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>KYV Store</header>
+
+<div class="container">
+  <img src="https://via.placeholder.com/350x250" alt="Sneakers">
+  <div class="info">
+    <h1>Sneakers</h1>
+    <p>Comfortable and stylish sneakers perfect for sports, casual outings, and daily wear. Durable sole with breathable fabric.</p>
+    <div class="price">$89.99</div>
+    <button onclick="addToCart()">Add to Cart</button>
+    <br>
+    <a href="index.html">&larr; Back to Home</a>
+  </div>
+</div>
+
+<footer>&copy; 2025 KYV Store</footer>
+
+<script>
+  function addToCart() {
+    alert("Sneakers added to cart!");
+    // Advanced: Save to cart using localStorage or JS array later
+  }
+</script>
+
+</body>
+</html>

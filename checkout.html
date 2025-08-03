@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout - KYV Store</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #fff;
+      padding: 20px;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .container {
+      max-width: 600px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-top: 0;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+    button {
+      background: #000;
+      color: #fff;
+      padding: 12px;
+      width: 100%;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    footer {
+      text-align: center;
+      font-size: 14px;
+      padding: 20px;
+      background: #fff;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>KYV Store - Checkout</header>
+
+<div class="container">
+  <h2>Checkout</h2>
+  <form onsubmit="submitOrder(event)">
+    <label>Full Name</label>
+    <input type="text" required placeholder="John Doe" />
+
+    <label>Email</label>
+    <input type="email" required placeholder="john@example.com" />
+
+    <label>Shipping Address</label>
+    <textarea rows="3" required placeholder="123 Main St, City, Country"></textarea>
+
+    <label>Payment Method</label>
+    <select required>
+      <option value="">Select</option>
+      <option value="momo">Mobile Money</option>
+      <option value="paypal">PayPal</option>
+      <option value="card">Credit Card</option>
+    </select>
+
+    <button type="submit">Place Order</button>
+  </form>
+</div>
+
+<footer>&copy; 2025 KYV Store</footer>
+
+<script>
+  function submitOrder(event) {
+    event.preventDefault();
+    alert("Order submitted! Thank you for shopping with KYV Store.");
+    window.location.href = "index.html"; // Go back to homepage
+  }
+</script>
+
+</body>
+</html>
